@@ -19,7 +19,7 @@ class CardsScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text("Cards Screen"),
       ),
-      body: _CardsView(),
+      body: const _CardsView(),
     );
   }
 }
@@ -37,7 +37,7 @@ class _CardsView extends StatelessWidget {
           ...cards.map((card) =>
               _CardType2(label: card['label'], elevation: card['elevation'])),
           ...cards.map((card) =>
-              _CardType4(label: card['label'], elevation: card['elevation'])),
+              _CardType3(label: card['label'], elevation: card['elevation'])),
           ...cards.map((card) =>
               _CardType4(label: card['label'], elevation: card['elevation'])),
           const SizedBox(height: 50)
@@ -119,7 +119,7 @@ class _CardType3 extends StatelessWidget {
   final String label;
   final double elevation;
 
-  const _CardType3({super.key, required this.label, required this.elevation});
+  const _CardType3({required this.label, required this.elevation});
 
   @override
   Widget build(BuildContext context) {
@@ -157,7 +157,7 @@ class _CardType4 extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
+    // final colors = Theme.of(context).colorScheme;
     return Card(
       clipBehavior: Clip.hardEdge,
       elevation: elevation,
