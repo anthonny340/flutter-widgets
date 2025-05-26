@@ -30,5 +30,11 @@ final GoRouter appRouter = GoRouter(
         builder: (BuildContext context, GoRouterState state) {
           return const ProgressScreen();
         }),
+    GoRoute(
+        path: '/snackbars',
+        name: SnackbarScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const SnackbarScreen();
+        }),
   ],
 );
