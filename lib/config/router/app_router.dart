@@ -36,5 +36,11 @@ final GoRouter appRouter = GoRouter(
         builder: (BuildContext context, GoRouterState state) {
           return const SnackbarScreen();
         }),
+    GoRoute(
+        path: '/animated',
+        name: AnimatedScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const AnimatedScreen();
+        }),
   ],
 );
