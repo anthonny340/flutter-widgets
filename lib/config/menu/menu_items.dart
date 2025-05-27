@@ -39,4 +39,10 @@ const appMenuItems = <MenuItem>[
     icon: Icons.info_outline,
     link: '/snackbars',
   ),
+  MenuItem(
+    title: 'Animated container',
+    subTitle: 'Statefull widget animado',
+    icon: Icons.check_box_outline_blank,
+    link: '/animated',
+  ),
 ];
