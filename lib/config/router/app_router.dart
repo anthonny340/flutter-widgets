@@ -48,5 +48,11 @@ final GoRouter appRouter = GoRouter(
         builder: (BuildContext context, GoRouterState state) {
           return const UiControlsScreen();
         }),
+    GoRoute(
+        path: '/tutorial',
+        name: AppTutorialScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const AppTutorialScreen();
+        }),
   ],
 );
