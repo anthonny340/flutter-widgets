@@ -42,5 +42,11 @@ final GoRouter appRouter = GoRouter(
         builder: (BuildContext context, GoRouterState state) {
           return const AnimatedScreen();
         }),
+    GoRoute(
+        path: '/ui-controls',
+        name: UiControlsScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const UiControlsScreen();
+        }),
   ],
 );
