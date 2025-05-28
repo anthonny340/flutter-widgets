@@ -51,4 +51,10 @@ const appMenuItems = <MenuItem>[
     icon: Icons.car_rental_rounded,
     link: '/ui-controls',
   ),
+  MenuItem(
+    title: 'Introduccion a la aplicacion',
+    subTitle: 'Un tutorial introductorio',
+    icon: Icons.account_box_sharp,
+    link: '/tutorial',
+  ),
 ];
