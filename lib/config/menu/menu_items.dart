@@ -57,4 +57,10 @@ const appMenuItems = <MenuItem>[
     icon: Icons.account_box_sharp,
     link: '/tutorial',
   ),
+  MenuItem(
+    title: 'InfiniteScroll y pull',
+    subTitle: 'Listas infinitas y pull to refresh',
+    icon: Icons.list_alt_rounded,
+    link: '/infinite',
+  ),
 ];
