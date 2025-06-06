@@ -16,6 +16,12 @@ class MenuItem {
 
 const appMenuItems = <MenuItem>[
   MenuItem(
+    title: 'RiverPod Counter ',
+    subTitle: 'Introduccion a RiverPod',
+    icon: Icons.add,
+    link: '/counter_screen',
+  ),
+  MenuItem(
     title: 'Botones',
     subTitle: 'Varios botones en Flutter',
     icon: Icons.smart_button_outlined,
@@ -62,5 +68,11 @@ const appMenuItems = <MenuItem>[
     subTitle: 'Listas infinitas y pull to refresh',
     icon: Icons.list_alt_rounded,
     link: '/infinite',
+  ),
+  MenuItem(
+    title: 'Theme Changer',
+    subTitle: 'Cambiar el tema con RiverPod',
+    icon: Icons.color_lens_rounded,
+    link: '/theme-changer',
   ),
 ];

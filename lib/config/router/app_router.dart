@@ -60,5 +60,17 @@ final GoRouter appRouter = GoRouter(
         builder: (BuildContext context, GoRouterState state) {
           return const InfiniteScrollScreen();
         }),
+    GoRoute(
+        path: '/counter_screen',
+        name: CounterScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const CounterScreen();
+        }),
+    GoRoute(
+        path: '/theme-changer',
+        name: ThemeChangerScreen.name,
+        builder: (BuildContext context, GoRouterState state) {
+          return const ThemeChangerScreen();
+        }),
   ],
 );
