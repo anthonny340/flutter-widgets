@@ -9,14 +9,15 @@ class ThemeChangerScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final isDarkMode = ref.watch(isDarkModeProvider);
+    final isDarkMode = ref.watch(themeNotifierProvider).isDarkMode;
     return Scaffold(
       appBar: AppBar(
         title: const Text('Theme changer'),
         actions: [
           IconButton(
             onPressed: () {
-              ref.read(isDarkModeProvider.notifier).update((state) => !state);
+              // ref.read(isDarkModeProvider.notifier).update((state) => !state);
+              ref.read(themeNotifierProvider.notifier).toggleDarkMode();
             },
             icon: isDarkMode
                 ? const Icon(Icons.dark_mode_outlined)
@@ -35,7 +36,9 @@ class _ThemeChangerView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final List<Color> colorsList = ref.watch(colorListProvider);
-    final int selectedColor = ref.watch(selectedColorProvider);
+
+
+    final int selectedColor = ref.watch(themeNotifierProvider).selectedColor;
     return ListView.builder(
       itemCount: colorsList.length,
       itemBuilder: (context, index) {
@@ -48,7 +51,7 @@ class _ThemeChangerView extends ConsumerWidget {
             groupValue: selectedColor,
             onChanged: (value) {
               // ref.read(selectedColorProvider.notifier).update((state) => index); //Op2
-              ref.read(selectedColorProvider.notifier).state = index; //Op1
+              ref.read(themeNotifierProvider.notifier).changeColorIndex(index); //Op1
             });
       },
     );

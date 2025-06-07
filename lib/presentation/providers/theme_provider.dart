@@ -10,3 +10,22 @@ final colorListProvider = Provider((ref) => colorList);
 
 //Un simple int
 final selectedColorProvider = StateProvider<int>((ref) => 0);
+
+final themeNotifierProvider = StateNotifierProvider<ThemeNotifier, AppTheme>(
+  (ref) => ThemeNotifier(),
+);
+
+//Controller o Notifier
+class ThemeNotifier extends StateNotifier<AppTheme> {
+  // ThemeNotifier(super.state);
+  // STATE = Estado = new AppTheme();
+  ThemeNotifier() : super(AppTheme());
+
+  void toggleDarkMode() {
+    state = state.copyWith(isDarkMode: !state.isDarkMode);
+  }
+
+  void changeColorIndex(int colorIndex) {
+    state = state.copyWith(selectedColor: colorIndex);
+  }
+}
