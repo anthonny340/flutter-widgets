@@ -1,0 +1,96 @@
+# =========================================
+# Flutter / Dart .gitignore
+# =========================================
+
+# Flutter/Dart related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+coverage/
+generated_plugin_registrant.dart
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+
+# Xcode
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android
+.gradle/
+**/gradle-wrapper.jar
+.gradle/
+local.properties
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/gradle/
+android/app/build/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Windows
+windows/ephemeral/
+
+# Linux
+linux/ephemeral/
+
+# macOS
+macos/Flutter/ephemeral/
+*.xcuserstate
+
+# Web
+web/manifest.json
+web/firebase-messaging-sw.js
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Misc
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+*.lock
+*.orig
+*.rej
+
+# =========================================
+# END
+# =========================================

@@ -7,8 +7,10 @@
       "name": "widgets_app",
       "version": "1.0.0+1",
       "dependencies": [
+        "animate_do",
         "cupertino_icons",
         "flutter",
+        "flutter_riverpod",
         "go_router"
       ],
       "devDependencies": [
@@ -53,6 +55,17 @@
       ]
     },
     {
+      "name": "flutter_riverpod",
+      "version": "2.6.1",
+      "dependencies": [
+        "collection",
+        "flutter",
+        "meta",
+        "riverpod",
+        "state_notifier"
+      ]
+    },
+    {
       "name": "flutter",
       "version": "0.0.0",
       "dependencies": [
@@ -68,6 +81,13 @@
       "name": "cupertino_icons",
       "version": "1.0.8",
       "dependencies": []
+    },
+    {
+      "name": "animate_do",
+      "version": "4.2.0",
+      "dependencies": [
+        "flutter"
+      ]
     },
     {
       "name": "stream_channel",
@@ -171,6 +191,16 @@
       ]
     },
     {
+      "name": "riverpod",
+      "version": "2.6.1",
+      "dependencies": [
+        "collection",
+        "meta",
+        "stack_trace",
+        "state_notifier"
+      ]
+    },
+    {
       "name": "sky_engine",
       "version": "0.0.0",
       "dependencies": []
@@ -248,6 +278,13 @@
       "name": "vm_service",
       "version": "14.2.5",
       "dependencies": []
+    },
+    {
+      "name": "state_notifier",
+      "version": "1.0.0",
+      "dependencies": [
+        "meta"
+      ]
     }
   ],
   "configVersion": 1
