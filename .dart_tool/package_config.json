@@ -2,22 +2,16 @@
   "configVersion": 2,
   "packages": [
     {
-      "name": "animate_do",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/animate_do-4.2.0",
-      "packageUri": "lib/",
-      "languageVersion": "3.1"
-    },
-    {
       "name": "async",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/async-2.13.0",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/async-2.11.0",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "2.18"
     },
     {
       "name": "boolean_selector",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/boolean_selector-2.1.2",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/boolean_selector-2.1.1",
       "packageUri": "lib/",
-      "languageVersion": "3.1"
+      "languageVersion": "2.17"
     },
     {
       "name": "characters",
@@ -62,12 +56,6 @@
       "languageVersion": "3.1"
     },
     {
-      "name": "flutter_riverpod",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/flutter_riverpod-2.6.1",
-      "packageUri": "lib/",
-      "languageVersion": "2.17"
-    },
-    {
       "name": "flutter_test",
       "rootUri": "file:///A:/flutter/packages/flutter_test",
       "packageUri": "lib/",
@@ -81,9 +69,9 @@
     },
     {
       "name": "go_router",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/go_router-15.1.3",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/go_router-15.1.2",
       "packageUri": "lib/",
-      "languageVersion": "3.6"
+      "languageVersion": "3.4"
     },
     {
       "name": "leak_tracker",
@@ -140,12 +128,6 @@
       "languageVersion": "3.4"
     },
     {
-      "name": "riverpod",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/riverpod-2.6.1",
-      "packageUri": "lib/",
-      "languageVersion": "2.17"
-    },
-    {
       "name": "sky_engine",
       "rootUri": "file:///A:/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
@@ -153,21 +135,15 @@
     },
     {
       "name": "source_span",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/source_span-1.10.1",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/source_span-1.10.0",
       "packageUri": "lib/",
-      "languageVersion": "3.1"
+      "languageVersion": "2.18"
     },
     {
       "name": "stack_trace",
       "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/stack_trace-1.12.1",
       "packageUri": "lib/",
       "languageVersion": "3.4"
-    },
-    {
-      "name": "state_notifier",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/state_notifier-1.0.0",
-      "packageUri": "lib/",
-      "languageVersion": "2.12"
     },
     {
       "name": "stream_channel",
@@ -177,15 +153,15 @@
     },
     {
       "name": "string_scanner",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/string_scanner-1.4.1",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/string_scanner-1.2.0",
       "packageUri": "lib/",
-      "languageVersion": "3.1"
+      "languageVersion": "2.18"
     },
     {
       "name": "term_glyph",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/term_glyph-1.2.2",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/term_glyph-1.2.1",
       "packageUri": "lib/",
-      "languageVersion": "3.1"
+      "languageVersion": "2.12"
     },
     {
       "name": "test_api",
@@ -201,9 +177,9 @@
     },
     {
       "name": "vm_service",
-      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/vm_service-15.0.2",
+      "rootUri": "file:///C:/Users/sache/AppData/Local/Pub/Cache/hosted/pub.dev/vm_service-14.2.5",
       "packageUri": "lib/",
-      "languageVersion": "3.5"
+      "languageVersion": "3.3"
     },
     {
       "name": "widgets_app",
